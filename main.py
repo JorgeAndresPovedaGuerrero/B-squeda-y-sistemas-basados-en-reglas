@@ -9,7 +9,7 @@ def ejecutar_sistema():
     
     # Personalizado para iniciar en Sabaneta
     punto_partida = 'Sabaneta'
-    punto_destino = 'Estadio'
+    punto_destino = 'San Javier'
     
     print(f"\nCalculando la mejor ruta desde {punto_partida} hasta {punto_destino} usando IA...\n")
     
